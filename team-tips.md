@@ -6,4 +6,5 @@ This file is used in the merge conflict lab. Everyone edits the same line on pur
 
 ## Tips
 
-Always give clear detailed prompt with guardrails for a good AI response.
+- Facilitator tip: pull from upstream before you start any new piece of work.
+- Always give clear detailed prompt with guardrails for a good AI response.
