@@ -7,3 +7,4 @@
 | `git commit -m "message"` | Saves a snapshot of staged changes with a short description. |
 | `git pull` | Fetches from the remote and merges updates into your current branch. |
 | `git push` | Sends your local commits to the remote repository. |
+| `git blame <file>` | Shows who last changed each line of a file and in which commit. |
